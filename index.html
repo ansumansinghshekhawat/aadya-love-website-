@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Love, Aadya</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;600;700&family=Dancing+Script:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Floating Hearts Background -->
+    <div class="floating-hearts"></div>
+    
+    <!-- Navigation -->
+    <nav class="genz-nav">
+        <div class="nav-brand">A+A</div>
+        <div class="nav-links">
+            <button class="nav-btn" onclick="scrollToSection('home')">Home</button>
+            <button class="nav-btn" onclick="scrollToSection('story')">Our Story</button>
+            <button class="nav-btn" onclick="scrollToSection('moments')">Moments</button>
+            <button class="nav-btn" onclick="scrollToSection('letter')">Love Letter</button>
+        </div>
+        <button class="music-btn" onclick="toggleMusic()">
+            <i class="fas fa-music"></i>
+        </button>
+    </nav>
+
+    <!-- Audio Player -->
+    <audio id="loveSong" loop>
+        <source src="song.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Hero Section -->
+    <section id="home" class="fullscreen-hero">
+        <div class="hero-content">
+            <h1 class="genz-title">AADYA <span class="heart-pulse">❤</span> ANSHUMAN</h1>
+            <p class="genz-subtitle">Two souls, one forever</p>
+            <div class="scroll-down">
+                <i class="fas fa-chevron-down bounce"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- Winter Thaw Section -->
+    <section id="story" class="story-section">
+        <div class="container">
+            <div class="text-content left-text">
+                <h2 class="section-title">Winter Thaw <span class="emoji">❄️→🌷</span></h2>
+                <p>The true shift happened after our winter vacation. I remember the drive from the station to her hostel vividly. There was a strange, immediate ease between us—a feeling that we weren't just "getting to know" each other, but rather "remembering" someone we had known for a lifetime.</p>
+                <p>As the semester unfolded, we began to realize that we were two halves of a whole. Aadya had gaps in her life—spaces where she needed to feel protected, safe, and truly seen. I stepped into those spaces, finding a deep sense of purpose in being the person she could rely on, the one who provided a sanctuary of comfort.</p>
+            </div>
+            <div class="image-container circle-image">
+                <!-- Replace with your first image -->
+                <img src="images/image1.jpg" alt="Our winter memory">
+            </div>
+        </div>
+    </section>
+
+    <!-- March 31st Section -->
+    <section class="fullscreen-image-section">
+        <div class="full-image-container">
+            <!-- Replace with your second image -->
+            <img src="images/image2.jpg" alt="March 31st memory">
+            <div class="image-overlay">
+                <div class="date-box">
+                    <h3>March 31st</h3>
+                    <p>A Promise of Forever</p>
+                </div>
+                <div class="quote-box">
+                    <p>"Who am I going to show these photos to? Our kids?"</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Golden Tree Section -->
+    <section class="story-section alt-bg">
+        <div class="container reverse">
+            <div class="image-container curved-image">
+                <!-- Replace with your third image -->
+                <img src="images/image3.jpg" alt="Golden Tree Hotel memory">
+            </div>
+            <div class="text-content right-text">
+                <h2 class="section-title">Golden Tree & Summer Ache <span class="emoji">🌳💘</span></h2>
+                <p>Before the long silence of summer vacation, we needed one night where the world was just the two of us. We chose the Golden Tree Hotel in Allahabad. I remember the butterflies—the kind that makes your stomach feel like it's floating.</p>
+                <p>When we entered the room, I saw her face go completely red as she lay on the bed. I hugged her from behind, whispering, "Baby, we finally made it." We were nervous, vulnerable, and completely exposed to one another.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Summer Longing Section -->
+    <section id="moments" class="moments-grid">
+        <h2 class="section-title center">Summer Longing <span class="emoji">☀️💕</span></h2>
+        <div class="grid-container">
+            <div class="moment-card">
+                <div class="moment-image square-image">
+                    <!-- Replace with your fourth image -->
+                    <img src="images/image4.jpg" alt="Lucknow memory">
+                </div>
+                <div class="moment-text">
+                    <h3>Lucknow Reunion</h3>
+                    <p>Summer was a lesson in longing. I traveled to Lucknow just to see her. The moment I saw her at the metro station, the world went quiet again.</p>
+                </div>
+            </div>
+            <div class="moment-card">
+                <div class="moment-text">
+                    <h3>Cherry Tree Cafe</h3>
+                    <p>We had breakfast at Cherry Tree Cafe and wandered through Lulu Mall, finding a hidden, thrilling moment of closeness in the fire exit.</p>
+                </div>
+                <div class="moment-image circle-image">
+                    <!-- Replace with your fifth image -->
+                    <img src="images/image5.jpg" alt="Cafe memory">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Third Semester Section -->
+    <section class="fullscreen-image-section dragon-section">
+        <div class="full-image-container">
+            <!-- Replace with your sixth image -->
+            <img src="images/image6.jpg" alt="Third semester memory">
+            <div class="text-overlay">
+                <h2>Dragons & Ramen <span class="emoji">🐉🍜</span></h2>
+                <p>The third semester has been our best chapter yet. We stayed in a Dragon Ball-themed hotel, a place as unique as our bond. I can still taste the ramen she cooked for me on that balcony. It wasn't just food; it was her care made edible.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Love Letter Section -->
+    <section id="letter" class="love-letter-section">
+        <div class="letter-container">
+            <div class="letter-header">
+                <h2>To My Aadya</h2>
+                <p class="letter-date">September 1st & Beyond</p>
+            </div>
+            <div class="letter-content">
+                <p>September 1st in Lucknow is a core memory for me. Watching you get ready in our room and taking photos of your outfits wasn't just fun—it was a glimpse of the future I dream about every single day.</p>
+                
+                <p>We were such fools, dancing to 'Baby Shark' after cutting your cake, and even getting locked on the balcony felt like an adventure because I was with you.</p>
+                
+                <p>But that night, when it was just us... that connection we felt was on another level. It was deep, it was soul-stirring, and it made me realize I want every version of you, in every moment, for the rest of my life.</p>
+                
+                <p>2026 and Beyond: We ended the last year with a kiss and stepped into 2026 the same way. Looking back at this year—from the library "study" sessions where no studying happened, to you polishing my nails while I sat like your "baby"—I see a life I don't want to live with anyone else.</p>
+                
+                <p>I know I'm not perfect. I know I make you cry over silly things, and I'm working every day to be the man you deserve. Because when I make you smile, I feel like I've won at life.</p>
+                
+                <p>Here is to the girl who changed my academics, my habits, and my heart. Here is to us.</p>
+                
+                <div class="letter-signature">
+                    <p>With all my love, now and forever,</p>
+                    <h3>Your Anshuman</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="genz-footer">
+        <div class="footer-content">
+            <div class="footer-heart">
+                <i class="fas fa-heart"></i>
+            </div>
+            <p>Made with infinite love for Aadya</p>
+            <p class="footer-note">This website will live forever, just like my love for you</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
